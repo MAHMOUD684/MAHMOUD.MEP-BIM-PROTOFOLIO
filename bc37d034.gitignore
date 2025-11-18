@@ -1,0 +1,38 @@
+# .gitignore for Portfolio Project
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.atom/
+
+# Node modules (if using npm later)
+node_modules/
+package-lock.json
+
+# Build/Distribution files
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
+
+# Sensitive files
+.env
+.env.local
+secrets.json
+
+# Compiled files
+*.class
+*.pyc
+__pycache__/
